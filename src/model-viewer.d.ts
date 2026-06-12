@@ -1,0 +1,15 @@
+import type { ModelViewerElement } from "@google/model-viewer";
+import type { DetailedHTMLProps, HTMLAttributes } from "react";
+
+declare module "react" {
+  namespace JSX {
+    interface IntrinsicElements {
+      "model-viewer": Partial<
+        DetailedHTMLProps<
+          HTMLAttributes<ModelViewerElement>,
+          ModelViewerElement
+        >
+      >;
+    }
+  }
+}
